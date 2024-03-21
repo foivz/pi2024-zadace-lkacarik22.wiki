@@ -2,6 +2,9 @@
 
 ## 1. Uvod
 ### 1.1. Svrha
+
+Ovaj dokument predstavlja specifikaciju softverskih zahtjeva za Sustav za praćenje narudžbi u studentskom restoranu. Specifikacija zahtjeva je izrađena na temelju korisničkih zahtjeva dostavljenih od strane Studentskog centra Varaždin (SCVZ). Ciljana skupina specifikacije zahtjeva su projekt menadžeri koji će upravljati izradom rješenja, dizajneri i programeri koji će osmisliti i implementirati softversko rješenje, te testeri koji će provjeriti da rješenje ispunjava zahtjeve.
+
 ### 1.2. Opseg
 ### 1.3. Definicije, akronimi i skraćenice
 ### 1.4. Reference
