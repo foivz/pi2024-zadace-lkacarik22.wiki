@@ -52,11 +52,13 @@ Korisnici "BudemSmislioKasnije" softverskog rješenja očekuju sljedeće mogućn
 
 ### 2.3. Karakteristike korisnika
 
-
+Korisnici koji će koristiti "BudemSmislioKasnije" su studenti i zaposlenici studentskog restorana. Postoje dvije korisničke uloge - zaposlenik i student.  Zaposlenici će imati posebno korisničko sučelje za prijavu i razlićite mogućnosti u aplikaciji za razliku od studenata. Svi korisnici aplikacije imaju različite razine računalne pismenosti. 
 
 ### 2.4. Ograničenja
 ### 2.5. Pretpostavke i ovisnosti
 ### 2.6. Ostalo
+
+Nema potrebe za elaboracijom dodatnih aspekata.
 
 ## 3. Funkcionalni zahtjevi
 ### 3.1. Dinamika realizacije zahtjeva
