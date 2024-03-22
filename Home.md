@@ -14,8 +14,22 @@ Predlaže se izrada softverske aplikacija nazvane "BudemSmislioKasnije" koje bi 
 Aplikacija studentskog restorana će imati mogućnosti praćenja preference studenata te bilježenja povratnih informacija ocijenjivanjem obroka od strane studenata. Dodatno, kako bi se smanjilo vrijeme čekanja narudžbi, u aplikaciji će biti moguće narudžbe u studentskom restoranu. U aplikaciji studentskog restorana studentima će biti moguće ocijenjivanje obroka na ljestvici od 1 do 5. Recenziju će biti moguće objaviti samo za obrok ili narudžbu koju su studenti konzumirali. Obrok ili narudžba ne smije biti starija od 24 sata. Ocjenjivati će se ukus i količina hrane te će studenti moći ostaviti komentar. Nakon objavljivanja narudžbe studentima će biti darovani poklon bonovi koje će moći iskoristiti za plaćanje u menzi. Ukoliko se u određenom periodu za određeno jelo pojavi veliki broj niskih recenzija, voditelj menze će biti obaviješten. U aplikaciji će biti omogućeno naručivanje određenih menija (ali ne i pojedinih stavki). Narudžbe studenata će biti povezane sa njihovim brojem X-ice. Studentima će u aplikaciji biti omogućeno praćenje statusa narudžbe. Prijava u aplikaciju će se izvršavati brojem X-ice i odabrane lozinke. Zaposlenicima studentskog restorana biti će omogućeno praćenje najpopularnijih narudžbi i brzina pripreme svakog obroka. Aplikacija se izrađuje sa svrhom poboljšanja kvalitete rada studentskog restorana te većem zadovoljstvu studenata. 
 
 ### 1.3. Definicije, akronimi i skraćenice
+
+* Meni - pojedine stavke koje nudi studentski restoran kombiniraju se u menije koje studenti mogu odabrati. U aplikaciji studenti prilikom naručivanja mogu birati do 3 menije svaki dan. Menije za određeni dan slažu zaposlenici restorana.
+
 ### 1.4. Reference
+
+1. Dokument opisa problemske domene
+
 ### 1.5. Struktura dokumenta
+
+U poglavlju 2 opisuje se aplikacije i njene funkcije. Opisuju se karakteristike korisnika te određena ograničenja u kontekstu softverskih rješenja. Navode se pretpostavke i ovisnosti u izradi softvershih rješenja. 
+
+U poglavlju 3 definiraju se funkcionalni zahtjevi na način da dizajneri i programeri imaju dovoljno informacija i detalja kako bi razradili i implementirali programska rješenja te kako bi testeri mogli uspješno i temeljito testirati gotove prototipe aplikacije.
+
+U poglavlju 4 definiraju se nefunkcionalni zahtjevi koji se trebaju uzeti u obzir prilikom kreiranja aplikacije.
+
+U poglavlju 5 vizualiziraju se oznovni elementi korisničkog sučelja za aplikaciju.
 
 ## 2. Općeniti opis
 ### 2.1. Perspektiva proizvoda
