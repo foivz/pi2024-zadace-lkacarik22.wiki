@@ -51,6 +51,9 @@ Korisnici "BudemSmislioKasnije" softverskog rješenja očekuju sljedeće mogućn
 * Statistika brzine pripreme svakog jela
 
 ### 2.3. Karakteristike korisnika
+
+
+
 ### 2.4. Ograničenja
 ### 2.5. Pretpostavke i ovisnosti
 ### 2.6. Ostalo
