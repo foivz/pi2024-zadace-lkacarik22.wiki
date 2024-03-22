@@ -33,7 +33,23 @@ U poglavlju 5 vizualiziraju se oznovni elementi korisničkog sučelja za aplikac
 
 ## 2. Općeniti opis
 ### 2.1. Perspektiva proizvoda
+
+"BudemSmislioKasnije" samostalno je softversko rješenje koje je namijenjeno unaprijeđenju mogućnosti studentskog restorana kako bi pratili povratne informacije studenata o kvaliteti obroka koji se poslužuju. Softversko rješenje sadržavati će mobilnu aplikaciju koju će studenti moći preuzeti na svoj mobilni telefon te u sklopu aplikacije moći će recenzirati jela koja su konzumirali u studentskoj menzi i stvarati a la carte narudžbe. Prijava u aplikaciju studentima će biti omogućena pomoću X-ice ili pomoću JMBAG-a i unaprijed zadane lozinke. Aplikcija će koristiti ISSP Srce za praćenje potrošene subvencije i naručenih obroka za svakog studenta. S obzirom da će se studenti prijavljivati u aplikaciju X-icom ili JMBAG-om i lozinkom, aplikacija će biti ovisna o ISSP sustavu za provjeru korisničkih podataka prilikom prijave. "BudemSmislioKasnije" nema potrebu izravnog korištelja hardverskih ili komuniakcijskih tehnologija.
+
 ### 2.2. Funkcije proizvoda
+
+Korisnici "BudemSmislioKasnije" softverskog rješenja očekuju sljedeće mogućnosti:
+
+* Prijava studenata u aplikaciju
+* Mogućnost praćenja statusa narudžbi koje su stvorene
+* Mogućnost ocijenjivanja konzumiranih jela 
+* Ograničenje dostupnog vremena za ocijenjivanje jela
+* Skupljanje poklon bonova prilikom recenziranja jela
+* Praćenje ocjena za svako jelo 
+* Dolazak obavijesti voditelju menze ukoliko jelo ima niske recenzije
+* Mogućnost praćenja popularnih jela
+* Statistika brzine pripreme svakog jela
+
 ### 2.3. Karakteristike korisnika
 ### 2.4. Ograničenja
 ### 2.5. Pretpostavke i ovisnosti
