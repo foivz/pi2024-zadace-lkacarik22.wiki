@@ -92,7 +92,7 @@ NFZ-8 - Sustav će koristiti podatke o studentima u skladu sa odredbama GDPR-a.
 
 ### 4.6. Upotrebljivost softvera
 
-NFZ-9 - Sadržaj objavljenih komentara u sklopu recenzija jela i narudžbi biti će provjeren za uvredljiv i vulgaran sadržaj
+NFZ-9 - Sadržaj objavljenih komentara u sklopu recenzija jela i narudžbi biti će provjeren za uvredljiv i vulgaran sadržaj  
 NFZ-10 - Sustav će omogućiti izmjenu ocjena i komentara u roku od 30 minuta nakon objave
 
 ### 4.6. Ostalo
