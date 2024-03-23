@@ -72,28 +72,28 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 ## 4. Nefunkcionalni zahtjevi
 ### 4.1. Izgled softvera
 
-NFZ-1 - Sustav će s korisnikom interakciju provoditi pomoću grafičkog sučelja i push notifikacija.  
+NFZ-1 - Sustav će s korisnikom interakciju provoditi pomoću grafičkog sučelja i push notifikacija.   
 NFZ-2 - Grafičko sučelje aplikacije biti će neformalnog/praktičnog oblika. Koristiti će se minimalistički i ilustrativni stil dizajna.  
 
 ### 4.2. Performanse softvera 
 
-NFZ-3 - Stvaranje narudžbi u aplikaciji biti će dostupno samo unutar vremena narudžbi u studentskom restoranu
-NFZ-4 - Sustav mora biti u mogućnosti podržati minimalno 100 korisnika u određenom trenutku
+NFZ-3 - Stvaranje narudžbi u aplikaciji biti će dostupno samo unutar vremena narudžbi u studentskom restoranu  
+NFZ-4 - Sustav mora biti u mogućnosti podržati minimalno 100 korisnika u određenom trenutku  
 
 ### 4.4. Izvođenje softvera i okruženje 
 
-NFZ-5 - Aplikacija mora biti kompatibilna sa verzijama Android operativnog sustava od 6.0 nadalje
-NFZ-6 - Aplikcija mora biti kompatibilna sa verzijama iOS operativnog sustava od iOS 11 nadalje
+NFZ-5 - Aplikacija mora biti kompatibilna sa verzijama Android operativnog sustava od 6.0 nadalje  
+NFZ-6 - Aplikcija mora biti kompatibilna sa verzijama iOS operativnog sustava od iOS 11 nadalje  
 
 ### 4.5. Sigurnost i privatnost
 
 NFZ-7 - Aplikacija će omogućiti objavljivanje opipsa menija i obroka samo zaposlenicima studentskog restorana  
-NFZ-8 - Sustav će koristiti podatke o studentima u skladu sa odredbama GDPR-a.
+NFZ-8 - Sustav će koristiti podatke o studentima u skladu sa odredbama GDPR-a.  
 
 ### 4.6. Upotrebljivost softvera
 
 NFZ-9 - Sadržaj objavljenih komentara u sklopu recenzija jela i narudžbi biti će provjeren za uvredljiv i vulgaran sadržaj  
-NFZ-10 - Sustav će omogućiti izmjenu ocjena i komentara u roku od 30 minuta nakon objave
+NFZ-10 - Sustav će omogućiti izmjenu ocjena i komentara u roku od 30 minuta nakon objave  
 
 ### 4.6. Ostalo
 
