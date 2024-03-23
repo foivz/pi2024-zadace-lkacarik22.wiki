@@ -55,7 +55,13 @@ Korisnici "BudemSmislioKasnije" softverskog rješenja očekuju sljedeće mogućn
 Korisnici koji će koristiti "BudemSmislioKasnije" su studenti i zaposlenici studentskog restorana. Postoje dvije korisničke uloge - zaposlenik i student.  Zaposlenici će imati posebno korisničko sučelje za prijavu i razlićite mogućnosti u aplikaciji za razliku od studenata. Svi korisnici aplikacije imaju različite razine računalne pismenosti. 
 
 ### 2.4. Ograničenja
+
+Kod softverskog rješenja "BudemSmislioKasnije" potrebno je osigurati da svaki student vidi samo svoje informacije o preostaloj subvenciji i ostale podatke sa ISSP Srca.. Kod razvoja aplikacije nisu primijećena ostala hardverska ograničenja ili potrebe za prilagodbu određenim vanjskim sustavima s obzirom da je aplikacija zaseban softver. 
+
 ### 2.5. Pretpostavke i ovisnosti
+
+U poslovanju studentskog restorana nisu planirane drastične promjename stoga se ne očekuju izvanredne izmjene konkretnih ili softverskih zahtjeva.
+
 ### 2.6. Ostalo
 
 Nema potrebe za elaboracijom dodatnih aspekata.
@@ -65,10 +71,32 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 
 ## 4. Nefunkcionalni zahtjevi
 ### 4.1. Izgled softvera
-### 4.2. Upotrebljivost softvera
-### 4.3. Performanse softvera 
+
+NFZ-1 - Sustav će s korisnikom interakciju provoditi pomoću grafičkog sučelja i push notifikacija.  
+NFZ-2 - Grafičko sučelje aplikacije biti će neformalnog/praktičnog oblika. Koristiti će se minimalistički i ilustrativni stil dizajna.  
+
+### 4.2. Performanse softvera 
+
+NFZ-3 - Stvaranje narudžbi u aplikaciji biti će dostupno samo unutar vremena narudžbi u studentskom restoranu
+NFZ-4 - Sustav mora biti u mogućnosti podržati minimalno 100 korisnika u određenom trenutku
+
 ### 4.4. Izvođenje softvera i okruženje 
+
+NFZ-5 - Aplikacija mora biti kompatibilna sa verzijama Android operativnog sustava od 6.0 nadalje
+NFZ-6 - Aplikcija mora biti kompatibilna sa verzijama iOS operativnog sustava od iOS 11 nadalje
+
 ### 4.5. Sigurnost i privatnost
+
+NFZ-7 - Aplikacija će omogućiti objavljivanje opipsa menija i obroka samo zaposlenicima studentskog restorana  
+NFZ-8 - Sustav će koristiti podatke o studentima u skladu sa odredbama GDPR-a.
+
+### 4.6. Upotrebljivost softvera
+
+NFZ-9 - Sadržaj objavljenih komentara u sklopu recenzija jela i narudžbi biti će provjeren za uvredljiv i vulgaran sadržaj
+NFZ-10 - Sustav će omogućiti izmjenu ocjena i komentara u roku od 30 minuta nakon objave
+
 ### 4.6. Ostalo
+
+Nema identificiranih ostalih nefunkcionalnih zahtjeva.
 
 ## 5. Skice zaslona
