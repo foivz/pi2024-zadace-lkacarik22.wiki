@@ -125,7 +125,7 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 **Prioritet [1-5]** | 4
 **Izvor** | Korisnički zahtjevi za Sustav za praćenje narudžbi u studentskom restoranu
 
-Skica zaslona coijenjivanja jela: https://github.com/foivz/pi2024-zadace-lkacarik22/blob/master/Documentation/Skica%20zaslona%20ocijenjivanja%20jela.PNG
+Skica zaslona ocijenjivanja jela: https://github.com/foivz/pi2024-zadace-lkacarik22/blob/master/Documentation/Skica%20zaslona%20ocijenjivanja%20jela.PNG
 
 **Identifikator** | **FZ-2**
 -|-
