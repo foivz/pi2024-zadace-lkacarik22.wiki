@@ -19,11 +19,33 @@ Studentski restoran trenutno ima informacijski sustav namijenjen isključivo pra
 
 Predlaže se izrada softverske aplikacija koja bi omogućila recenzije jela u studentskom restoranu te naručivanje pomoću aplikacije. U aplikaciji će biti moguće recenzirati svako jelo koje je student konzumirao, naručiti određene menije obijavljene od strane studentskog restorana te će zaposlenicima restorana biti omogućen pregled najpopularnijih obroka i brzina pripreme svakog jela. Aplikacija obuhvaća isključivo Studentski restoran Varaždin te se dobavljanje hrane i ostalog pribora u studentski restoran odvija van aplikacije.
 
-Aplikacija studentskog restorana će imati mogućnosti praćenja preference studenata te bilježenja povratnih informacija ocijenjivanjem obroka od strane studenata. Dodatno, kako bi se smanjilo vrijeme čekanja narudžbi, u aplikaciji će biti moguće narudžbe u studentskom restoranu. U aplikaciji studentskog restorana studentima će biti moguće ocijenjivanje obroka na ljestvici od 1 do 5. Recenziju će biti moguće objaviti samo za obrok ili narudžbu koju su studenti konzumirali. Obrok ili narudžba ne smije biti starija od 24 sata. Ocjenjivati će se ukus i količina hrane te će studenti moći ostaviti komentar. Nakon objavljivanja narudžbe studentima će biti darovani poklon bonovi koje će moći iskoristiti za plaćanje u menzi. Ukoliko se u određenom periodu za određeno jelo pojavi veliki broj niskih recenzija, voditelj menze će biti obaviješten. U aplikaciji će biti omogućeno naručivanje određenih menija (ali ne i pojedinih stavki). Narudžbe studenata će biti povezane sa njihovim brojem X-ice. Studentima će u aplikaciji biti omogućeno praćenje statusa narudžbe. Prijava u aplikaciju će se izvršavati brojem X-ice i odabrane lozinke. Zaposlenicima studentskog restorana biti će omogućeno praćenje najpopularnijih narudžbi i brzina pripreme svakog obroka. Aplikacija se izrađuje sa svrhom poboljšanja kvalitete rada studentskog restorana te većem zadovoljstvu studenata. 
+Aplikacija studentskog restorana će imati mogućnosti praćenja preference studenata te bilježenja povratnih informacija ocijenjivanjem obroka od strane studenata. Dodatno, kako bi se smanjilo vrijeme čekanja narudžbi, u aplikaciji će biti moguće narudžbe u studentskom restoranu. U aplikaciji studentskog restorana studentima će biti moguće ocijenjivanje obroka na ljestvici od 1 do 5. Recenziju će biti moguće objaviti samo za obrok ili narudžbu koju su studenti konzumirali. Obrok ili narudžba ne smije biti starija od 24 sata. Ocjenjivati će se ukus i količina hrane te će studenti moći ostaviti komentar. Nakon objavljivanja narudžbe studentima će biti darovani poklon bonovi koje će moći iskoristiti za plaćanje u menzi. Ukoliko se u određenom periodu za određeno jelo pojavi veliki broj niskih recenzija, voditelj menze će biti obaviješten. U aplikaciji će biti omogućeno naručivanje određenih menija (ali ne i pojedinih stavki). Zaposlenici će imati mogućnost dodavanja menija na katalog. Svaki meni mora sadržavati stavke iz tablice 1.  
+
+**Stavke menija** |
+-|
+-Juha | 
+-Glavno jelo | 
+-Prilog |  
+-Desert | 
+
+Tablica 1. 
+
+Narudžbe studenata će biti povezane sa njihovim brojem X-ice. Studentima će u aplikaciji biti omogućeno praćenje statusa narudžbe. Narudžba mora imati jedan od statusa navedenih u tablici 2.  
+
+**Status** |
+-|
+-Narudžba zadana |
+-U obradi | 
+-Jelo pripremljeno | 
+-Posluženo | 
+
+Tablica 2.
+
+Prijava u aplikaciju će se izvršavati brojem X-ice i odabrane lozinke. Zaposlenicima studentskog restorana biti će omogućeno praćenje najpopularnijih narudžbi i brzine pripreme svakog obroka. Aplikacija se izrađuje sa svrhom poboljšanja kvalitete rada studentskog restorana te većem zadovoljstvu studenata. 
 
 ### 1.3. Definicije, akronimi i skraćenice
 
-* _Meni_ - pojedine stavke koje nudi studentski restoran kombiniraju se u menije koje studenti mogu odabrati. U aplikaciji studenti prilikom naručivanja mogu birati do 3 menije svaki dan. Menije za određeni dan slažu zaposlenici restorana.  
+* _Meni_ - pojedine stavke koje nudi studentski restoran kombiniraju se u menije koje studenti mogu odabrati. U aplikaciji studenti prilikom naručivanja mogu birati do 3 menija svaki dan. Menije za određeni dan slažu zaposlenici restorana.  
 
 * _SCVZ_ - Studentski centar Varaždin  
 
@@ -36,6 +58,7 @@ Aplikacija studentskog restorana će imati mogućnosti praćenja preference stud
 ### 1.4. Reference
 
 1. Korisnički zahtjevi za Sustav za praćenje narudžbi u studentskom restoranu
+2. “830-1998 - IEEE Recommended Practice for Software Requirements Specifications.” IEEE, 1998. [Online]. Available: http://ieeexplore.ieee.org/servlet/opac?punumber=5841
 
 ### 1.5. Struktura dokumenta
 
@@ -92,6 +115,8 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 **Prioritet [1-5]** | 4
 **Izvor** | Korisnički zahtjevi za Sustav za praćenje narudžbi u studentskom restoranu
 
+Skica zaslona: https://github.com/foivz/pi2024-zadace-lkacarik22/blob/master/Documentation/Skica%20zaslona%20ocijenjivanja%20jela.PNG
+
 **Identifikator** | **FZ-2**
 -|-
 **Zahtjev** | Sustav će zaposlenicima omogućiti upisivanje menija koji se poslužuju.
@@ -108,6 +133,8 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 **Prioritet [1-5]** | 5
 **Izvor** | Korisnički zahtjevi za Sustav za praćenje narudžbi u studentskom restoranu
 
+Skica zaslona: https://github.com/foivz/pi2024-zadace-lkacarik22/blob/master/Documentation/Skica%20zaslona%20prijava.PNG
+
 **Identifikator** | **FZ-4**
 -|-
 **Zahtjev** | Sustav će omogućiti pregled kupljenih jela.
@@ -116,6 +143,8 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 **Prioritet [1-5]** | 3
 **Izvor** | Korisnički zahtjevi za Sustav za praćenje narudžbi u studentskom restoranu
 
+Skica zaslona: https://github.com/foivz/pi2024-zadace-lkacarik22/blob/master/Documentation/Skica%20zaslona%20pregled%20kupljenih%20jela.PNG
+
 **Identifikator** | **FZ-5**
 -|-
 **Zahtjev** | Sustav će omogućiti pregled stvorenih narudžbi.
@@ -123,6 +152,8 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 **Način provjere** | Nakon što korisnik (student) stvori narudžbu, u aplikaciji ta ista narudžba mora biti evidentirana te joj mora biti pridijeljen jedan od 4 statusa. Status narudžbe se treba mijenjati prilikom izrade i posluživanja jela kako bi korisnik bio obaviješten o statusu njegove narudžbe.
 **Prioritet [1-5]** | 4
 **Izvor** | Korisnički zahtjevi za Sustav za praćenje narudžbi u studentskom restoranu
+
+Skica zaslona: https://github.com/foivz/pi2024-zadace-lkacarik22/blob/master/Documentation/Skica%20zaslona%20pra%C4%87enja%20statusa%20narud%C5%BEbe.PNG
 
 **Identifikator** | **FZ-6**
 -|-
