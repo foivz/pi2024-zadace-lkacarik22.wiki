@@ -183,3 +183,13 @@ U inicijalnoj verziji softvera biti će realizirani svi zahtjevi.
 Nema identificiranih ostalih nefunkcionalnih zahtjeva.
 
 ## 5. Skice zaslona
+
+
+![FZ-1](https://github.com/foivz/pi2024-zadace-lkacarik22/assets/163014799/ecd0a687-96d6-4242-8b32-53619a1a4928)
+
+![FZ-3](https://github.com/foivz/pi2024-zadace-lkacarik22/assets/163014799/bca82a93-df1f-4c13-a630-2e7257a3eadc)
+
+![FZ-4](https://github.com/foivz/pi2024-zadace-lkacarik22/assets/163014799/9d3c77e8-5875-4e4d-a9b3-e6b4e8df39f8)
+
+![FZ-5](https://github.com/foivz/pi2024-zadace-lkacarik22/assets/163014799/d2c05d9c-ee60-4784-aff8-a6ebad5c3485)
+
