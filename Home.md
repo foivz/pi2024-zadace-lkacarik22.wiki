@@ -1,11 +1,11 @@
-<h1 align="center">Specifikacija softverskih zahtjeva za</h1>
+<h1 align="center">Specifikacija softverskih zahtjeva </h1>
 <h2 align="center"> Sustav za praćenje narudžbi u studentskom restoranu <h2>
 
 <p align="right">
 Kolegij: Programsko inženjerstvo <br>
 Akademska godina: 2023/2024 <br>
 Autor: Luka Kačarik <br>
-Datum: 22/3/2024 <br>
+Datum: 23/3/2024 <br>
 </p>
 
 ## 1. Uvod
