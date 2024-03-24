@@ -128,7 +128,7 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 -|-
 **Zahtjev** | Sustav će zaposlenicima omogućiti praćenje popularnih jela
 **Obrazloženje** | Zaposlenici će u sustavu imati mogućnost praćenja najpopularnijih jela za određeni dan, tjedan ili mjesec. Biti će moguće praćenje popularnih jela i popularnih stvorenih narudžbi.
-**Način provjere** | 
+**Način provjere** | U listi popularnih jela za određeni dan, tjedan ili mjesec biti će prikazana jela.
 **Prioritet [1-5]** | 2
 **Izvor** | Korisnički zahtjevi za Sustav za praćenje narudžbi u studentskom restoranu
 
@@ -137,7 +137,7 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 **Zahtjev** | Sustav će zaposlenicima omogućiti prikaz prosječnog vremena pripreme svakog jela/narudžbe
 **Obrazloženje** | Zaposlenicima će u sustavu biti dostupni podatci o vremenu pripreme svih jela i narudžbi. Ukoliko određeno jelo ima iznadprosiječno vrijeme pripreme to je indikator da bi se ono trebalo prilagoditi ili maknuti iz ponude.
 **Način provjere** | Svako jelo na katalogu mogućih menija mora imati pridijeljeno prosiječno vrijeme izrade i pripreme.
-**Prioritet [1-5]** | 
+**Prioritet [1-5]** | 2
 **Izvor** | Korisnički zahtjevi za Sustav za praćenje narudžbi u studentskom restoranu
 
 **Identifikator** | **FZ-8**
