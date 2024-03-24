@@ -134,7 +134,7 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 
 ### 3.1. Dinamika realizacije zahtjeva
 
-U inicijalnoj verziji softverabiti će realizirani svi zahtjevi.
+U inicijalnoj verziji softvera biti će realizirani svi zahtjevi.
 
 ## 4. Nefunkcionalni zahtjevi
 ### 4.1. Izgled softvera
