@@ -15,15 +15,15 @@ Aplikacija studentskog restorana će imati mogućnosti praćenja preference stud
 
 ### 1.3. Definicije, akronimi i skraćenice
 
-* Meni - pojedine stavke koje nudi studentski restoran kombiniraju se u menije koje studenti mogu odabrati. U aplikaciji studenti prilikom naručivanja mogu birati do 3 menije svaki dan. Menije za određeni dan slažu zaposlenici restorana.  
+* _Meni_ - pojedine stavke koje nudi studentski restoran kombiniraju se u menije koje studenti mogu odabrati. U aplikaciji studenti prilikom naručivanja mogu birati do 3 menije svaki dan. Menije za određeni dan slažu zaposlenici restorana.  
 
-* SCVZ - Studentski centar Varaždin  
+* _SCVZ_ - Studentski centar Varaždin  
 
-* X-ica - identifikacijski dokument kojim se dokazuje status studenta. Služi za ostvarenje povoljnije cijene prehrane u studentskom restoranu (menzi) za redovite studente. Svaki redoviti student ima određenu svotu novaca (subvencija) na X-ici te se subvencija koristi za ostvarivanje povoljnijih cijena prehrane.  
+* _X-ica_ - identifikacijski dokument kojim se dokazuje status studenta. Služi za ostvarenje povoljnije cijene prehrane u studentskom restoranu (menzi) za redovite studente. Svaki redoviti student ima određenu svotu novaca (subvencija) na X-ici te se subvencija koristi za ostvarivanje povoljnijih cijena prehrane.  
 
-* JMBAG - (Jedinstveni Matični Broj Akademskog Građana) je broj od 10 znamenki koji određuje svaku osobu akademske zajednice to jest svaku osobu koja je upisana u neku visokoobrazovnu ustanovu.  
+* _JMBAG_ - (Jedinstveni Matični Broj Akademskog Građana) je broj od 10 znamenki koji određuje svaku osobu akademske zajednice to jest svaku osobu koja je upisana u neku visokoobrazovnu ustanovu.  
 
-* ISSP - (Informacijski Sustav Studentskih Prava) omogućuje pojedinim pravnim osobama pristup podacima radi provjere studentskih prava te služi za evidenciju potrošnje subvencije za prehranu studenata.  
+* _ISSP_ - (Informacijski Sustav Studentskih Prava) omogućuje pojedinim pravnim osobama pristup podacima radi provjere studentskih prava te služi za evidenciju potrošnje subvencije za prehranu studenata.  
 
 ### 1.4. Reference
 
@@ -147,28 +147,28 @@ U inicijalnoj verziji softvera biti će realizirani svi zahtjevi.
 ## 4. Nefunkcionalni zahtjevi
 ### 4.1. Izgled softvera
 
-NFZ-1 - Sustav će s korisnikom interakciju provoditi pomoću grafičkog sučelja i push notifikacija.   
-NFZ-2 - Grafičko sučelje aplikacije biti će neformalnog/praktičnog oblika. Koristiti će se minimalistički i ilustrativni stil dizajna.  
+**NFZ-1** - Sustav će s korisnikom interakciju provoditi pomoću grafičkog sučelja i push notifikacija.   
+**NFZ-2** - Grafičko sučelje aplikacije biti će neformalnog/praktičnog oblika. Koristiti će se minimalistički i ilustrativni stil dizajna.  
 
 ### 4.2. Performanse softvera 
 
-NFZ-3 - Stvaranje narudžbi u aplikaciji biti će dostupno samo unutar vremena narudžbi u studentskom restoranu  
-NFZ-4 - Sustav mora biti u mogućnosti podržati minimalno 100 korisnika u određenom trenutku  
+**NFZ-3** - Stvaranje narudžbi u aplikaciji biti će dostupno samo unutar vremena narudžbi u studentskom restoranu.  
+**NFZ-4** - Sustav mora biti u mogućnosti podržati minimalno 100 korisnika u određenom trenutku.  
 
 ### 4.4. Izvođenje softvera i okruženje 
 
-NFZ-5 - Aplikacija mora biti kompatibilna sa verzijama Android operativnog sustava od 6.0 nadalje  
-NFZ-6 - Aplikcija mora biti kompatibilna sa verzijama iOS operativnog sustava od iOS 11 nadalje  
+**NFZ-5** - Aplikacija mora biti kompatibilna sa verzijama Android operativnog sustava od 6.0 nadalje.  
+**NFZ-6** - Aplikcija mora biti kompatibilna sa verzijama iOS operativnog sustava od iOS 11 nadalje.  
 
 ### 4.5. Sigurnost i privatnost
 
-NFZ-7 - Aplikacija će omogućiti objavljivanje opipsa menija i obroka samo zaposlenicima studentskog restorana  
-NFZ-8 - Sustav će koristiti podatke o studentima u skladu sa odredbama GDPR-a.  
+**NFZ-7** - Aplikacija će omogućiti objavljivanje opipsa menija i obroka samo zaposlenicima studentskog restorana.  
+**NFZ-8** - Sustav će koristiti podatke o studentima u skladu sa odredbama GDPR-a.  
 
 ### 4.6. Upotrebljivost softvera
 
-NFZ-9 - Sadržaj objavljenih komentara u sklopu recenzija jela i narudžbi biti će provjeren za uvredljiv i vulgaran sadržaj  
-NFZ-10 - Sustav će omogućiti izmjenu ocjena i komentara u roku od 30 minuta nakon objave  
+**NFZ-9** - Sadržaj objavljenih komentara u sklopu recenzija jela i narudžbi biti će provjeren za uvredljiv i vulgaran sadržaj.  
+**NFZ-10** - Sustav će omogućiti izmjenu ocjena i komentara u roku od 30 minuta nakon objave.  
 
 ### 4.6. Ostalo
 
