@@ -9,17 +9,25 @@ Ovaj dokument predstavlja specifikaciju softverskih zahtjeva za Sustav za praće
 
 Studentski restoran trenutno ima informacijski sustav namijenjen isključivo praćenju potrošnje subvencije studenata i evidentiranju kupljenih obroka te slanju navedenih podataka sustavu ISVU. Komunikacija između blagajne i kuhinje prilikom narudžbe studenta odrađuje se direktnom komunikacijom zaposlenika. Studenti nemaju mogućnost recenzije obroka te digitalnom naručivanju jela.
 
-Predlaže se izrada softverske aplikacija nazvane "BudemSmislioKasnije" koje bi omogućilo recenzije jela u studentskom restoranu te naručivanje pomoću aplikacije. U aplikaciji će biti moguće recenzirati svako jelo koje je student konzumirao, naručiti određene menije obijavljene od strane studentskog restorana te će zaposlenicima restorana biti omogućen pregled najpopularnijih obroka i brzina pripreme svakog jela. "BudemSmislioKasnije" obuhvaća isključivo Studentski restoran Varaždin te se dobavljanje hrane i ostalog pribora u studentski restoran odvija van aplikacije.
+Predlaže se izrada softverske aplikacija koja bi omogućila recenzije jela u studentskom restoranu te naručivanje pomoću aplikacije. U aplikaciji će biti moguće recenzirati svako jelo koje je student konzumirao, naručiti određene menije obijavljene od strane studentskog restorana te će zaposlenicima restorana biti omogućen pregled najpopularnijih obroka i brzina pripreme svakog jela. Aplikacija obuhvaća isključivo Studentski restoran Varaždin te se dobavljanje hrane i ostalog pribora u studentski restoran odvija van aplikacije.
 
 Aplikacija studentskog restorana će imati mogućnosti praćenja preference studenata te bilježenja povratnih informacija ocijenjivanjem obroka od strane studenata. Dodatno, kako bi se smanjilo vrijeme čekanja narudžbi, u aplikaciji će biti moguće narudžbe u studentskom restoranu. U aplikaciji studentskog restorana studentima će biti moguće ocijenjivanje obroka na ljestvici od 1 do 5. Recenziju će biti moguće objaviti samo za obrok ili narudžbu koju su studenti konzumirali. Obrok ili narudžba ne smije biti starija od 24 sata. Ocjenjivati će se ukus i količina hrane te će studenti moći ostaviti komentar. Nakon objavljivanja narudžbe studentima će biti darovani poklon bonovi koje će moći iskoristiti za plaćanje u menzi. Ukoliko se u određenom periodu za određeno jelo pojavi veliki broj niskih recenzija, voditelj menze će biti obaviješten. U aplikaciji će biti omogućeno naručivanje određenih menija (ali ne i pojedinih stavki). Narudžbe studenata će biti povezane sa njihovim brojem X-ice. Studentima će u aplikaciji biti omogućeno praćenje statusa narudžbe. Prijava u aplikaciju će se izvršavati brojem X-ice i odabrane lozinke. Zaposlenicima studentskog restorana biti će omogućeno praćenje najpopularnijih narudžbi i brzina pripreme svakog obroka. Aplikacija se izrađuje sa svrhom poboljšanja kvalitete rada studentskog restorana te većem zadovoljstvu studenata. 
 
 ### 1.3. Definicije, akronimi i skraćenice
 
-* Meni - pojedine stavke koje nudi studentski restoran kombiniraju se u menije koje studenti mogu odabrati. U aplikaciji studenti prilikom naručivanja mogu birati do 3 menije svaki dan. Menije za određeni dan slažu zaposlenici restorana.
+* Meni - pojedine stavke koje nudi studentski restoran kombiniraju se u menije koje studenti mogu odabrati. U aplikaciji studenti prilikom naručivanja mogu birati do 3 menije svaki dan. Menije za određeni dan slažu zaposlenici restorana.  
+
+* SCVZ - Studentski centar Varaždin  
+
+* X-ica - identifikacijski dokument kojim se dokazuje status studenta. Služi za ostvarenje povoljnije cijene prehrane u studentskom restoranu (menzi) za redovite studente. Svaki redoviti student ima određenu svotu novaca (subvencija) na X-ici te se subvencija koristi za ostvarivanje povoljnijih cijena prehrane.  
+
+* JMBAG - (Jedinstveni Matični Broj Akademskog Građana) je broj od 10 znamenki koji određuje svaku osobu akademske zajednice to jest svaku osobu koja je upisana u neku visokoobrazovnu ustanovu.  
+
+* ISSP - (Informacijski Sustav Studentskih Prava) omogućuje pojedinim pravnim osobama pristup podacima radi provjere studentskih prava te služi za evidenciju potrošnje subvencije za prehranu studenata.  
 
 ### 1.4. Reference
 
-1. Dokument opisa problemske domene
+1. Korisnički zahtjevi za Sustav za praćenje narudžbi u studentskom restoranu
 
 ### 1.5. Struktura dokumenta
 
@@ -34,29 +42,29 @@ U poglavlju 5 vizualiziraju se oznovni elementi korisničkog sučelja za aplikac
 ## 2. Općeniti opis
 ### 2.1. Perspektiva proizvoda
 
-"BudemSmislioKasnije" samostalno je softversko rješenje koje je namijenjeno unaprijeđenju mogućnosti studentskog restorana kako bi pratili povratne informacije studenata o kvaliteti obroka koji se poslužuju. Softversko rješenje sadržavati će mobilnu aplikaciju koju će studenti moći preuzeti na svoj mobilni telefon te u sklopu aplikacije moći će recenzirati jela koja su konzumirali u studentskoj menzi i stvarati a la carte narudžbe. Prijava u aplikaciju studentima će biti omogućena pomoću X-ice ili pomoću JMBAG-a i unaprijed zadane lozinke. Aplikcija će koristiti ISSP Srce za praćenje potrošene subvencije i naručenih obroka za svakog studenta. S obzirom da će se studenti prijavljivati u aplikaciju X-icom ili JMBAG-om i lozinkom, aplikacija će biti ovisna o ISSP sustavu za provjeru korisničkih podataka prilikom prijave. "BudemSmislioKasnije" nema potrebu izravnog korištelja hardverskih ili komuniakcijskih tehnologija.
+Predložena aplikacija samostalno je softversko rješenje koje je namijenjeno unaprijeđenju mogućnosti studentskog restorana kako bi pratili povratne informacije studenata o kvaliteti obroka koji se poslužuju. Softversko rješenje sadržavati će mobilnu aplikaciju koju će studenti moći preuzeti na svoj mobilni telefon te u sklopu aplikacije moći će recenzirati jela koja su konzumirali u studentskoj menzi i stvarati a la carte narudžbe. Prijava u aplikaciju studentima će biti omogućena pomoću X-ice ili pomoću JMBAG-a i unaprijed zadane lozinke. Aplikcija će koristiti ISSP Srce za praćenje potrošene subvencije i naručenih obroka za svakog studenta. S obzirom da će se studenti prijavljivati u aplikaciju X-icom ili JMBAG-om i lozinkom, aplikacija će biti ovisna o ISSP sustavu za provjeru korisničkih podataka prilikom prijave. Aplikacija nema potrebu izravnog korištelja hardverskih ili komuniakcijskih tehnologija.
 
 ### 2.2. Funkcije proizvoda
 
-Korisnici "BudemSmislioKasnije" softverskog rješenja očekuju sljedeće mogućnosti:
+Korisnici aplikacije očekuju sljedeće mogućnosti:
 
 * Prijava studenata u aplikaciju
 * Mogućnost praćenja statusa narudžbi koje su stvorene
-* Mogućnost ocijenjivanja konzumiranih jela 
+* Mogućnost ocijenjivanja konzumiranih i naručenih jela 
 * Ograničenje dostupnog vremena za ocijenjivanje jela
 * Skupljanje poklon bonova prilikom recenziranja jela
-* Praćenje ocjena za svako jelo 
+* Praćenje i evidencija ocjena za svako jelo 
 * Dolazak obavijesti voditelju menze ukoliko jelo ima niske recenzije
 * Mogućnost praćenja popularnih jela
 * Statistika brzine pripreme svakog jela
 
 ### 2.3. Karakteristike korisnika
 
-Korisnici koji će koristiti "BudemSmislioKasnije" su studenti i zaposlenici studentskog restorana. Postoje dvije korisničke uloge - zaposlenik i student.  Zaposlenici će imati posebno korisničko sučelje za prijavu i razlićite mogućnosti u aplikaciji za razliku od studenata. Svi korisnici aplikacije imaju različite razine računalne pismenosti. 
+Korisnici koji će koristiti aplikaciju su studenti i zaposlenici studentskog restorana. Postoje dvije korisničke uloge - zaposlenik i student.  Zaposlenici će imati posebno korisničko sučelje za prijavu i razlićite mogućnosti u aplikaciji za razliku od studenata. Svi korisnici aplikacije imaju različite razine računalne pismenosti. 
 
 ### 2.4. Ograničenja
 
-Kod softverskog rješenja "BudemSmislioKasnije" potrebno je osigurati da svaki student vidi samo svoje informacije o preostaloj subvenciji i ostale podatke sa ISSP Srca.. Kod razvoja aplikacije nisu primijećena ostala hardverska ograničenja ili potrebe za prilagodbu određenim vanjskim sustavima s obzirom da je aplikacija zaseban softver. 
+Kod softverskog rješenja potrebno je osigurati da svaki student vidi samo svoje informacije o preostaloj subvenciji i ostale podatke sa ISSP Srca. Kod razvoja aplikacije nisu primijećena ostala hardverska ograničenja ili potrebe za prilagodbu određenim vanjskim sustavima s obzirom da je aplikacija zaseban softver. 
 
 ### 2.5. Pretpostavke i ovisnosti
 
@@ -119,7 +127,7 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 **Identifikator** | **FZ-7**
 -|-
 **Zahtjev** | Sustav će zaposlenicima omogućiti prikaz prosječnog vremena pripreme svakog jela/narudžbe
-**Obrazloženje** | Zaposlenicima će u sustavu biti dostupni podatci o vremenu pripreme svih jela.
+**Obrazloženje** | Zaposlenicima će u sustavu biti dostupni podatci o vremenu pripreme svih jela i narudžbi. Ukoliko određeno jelo ima iznadprosiječno vrijeme pripreme to je indikator da bi se ono trebalo prilagoditi ili maknuti iz ponude.
 **Način provjere** | Svako jelo na katalogu mogućih menija mora imati pridijeljeno prosiječno vrijeme izrade i pripreme.
 **Prioritet [1-5]** | 
 **Izvor** | Korisnički zahtjevi za Sustav za praćenje narudžbi u studentskom restoranu
@@ -127,7 +135,7 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 **Identifikator** | **FZ-8**
 -|-
 **Zahtjev** | Sustav će omogućiti pregled preostale subvencije dohvaćene sa ISSP Srce.
-**Obrazloženje** | Studenti će u aplikaciji moći vidjeti preostalu subvenciju u mjesecu. Iznos subvencije dohvaćati će se sa ISSP Srce.
+**Obrazloženje** | Studenti će u aplikaciji moći vidjeti preostalu subvenciju u mjesecu. Iznos subvencije dohvaćati će se sa ISSP. Ukoliko student potroši dostupnu mjesečnu subvenciju o tome će biti obaviješten putem aplikacije. 
 **Način provjere** | Iznos preostale subvencije mora biti vidljiv studentima u aplikaciji. Prilikom kupnje i naručivanja jela iznos subvencije se smanjuje.
 **Prioritet [1-5]** | 3
 **Izvor** | Korisnički zahtjevi za Sustav za praćenje narudžbi u studentskom restoranu
