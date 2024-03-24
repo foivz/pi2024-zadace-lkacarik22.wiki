@@ -71,42 +71,42 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 **Identifikator** | **FZ-1**
 -|-
 **Zahtjev** | Sustav će omogućiti ocijenjivanje naručenih jela.
-**Obrazloženje** | Aplikacija studentima mora omogućiti ocijenjivanje naručenih jela na skali od 1 do 5. Postojati će opcija za ocjenu ukusa i količine hrane. Nakon ocijenjivanja biti će moguće ostaviti komentar.
+**Obrazloženje** | Aplikacija studentima mora omogućiti ocijenjivanje naručenih jela na skali od 1 do 5. Postojati će opcija za ocjenu ukusa i količine hrane. Nakon ocijenjivanja biti će moguće ostaviti komentar. 
 **Način provjere** | Unos ocjene za određeno jelo i objava komentara treba rezultirati povratnom porukom na grafičkom sučelju kako je ocjena dana ili komentar obijavljen.
 **Prioritet [1-5]** | 4
-**Izvor** | 
+**Izvor** | Korisnički zahtjevi za Sustav za praćenje narudžbi u studentskom restoranu
 
 **Identifikator** | **FZ-2**
 -|-
 **Zahtjev** | Sustav će zaposlenicima omogućiti upisivanje menija koji se poslužuju.
 **Obrazloženje** | Sustav mora omogućiti zaposlenicima upis tri menija za svaki dan u tjednu. Svaki upisani meni mora sadržavati juhu, glavno jelo, prilog i desert. Zaposlenicima u sustavu mora biti omogućeno upisati sve menije za određeni tjedan odjednom ili zasebno dodati ili izmijeniti meni na određeni dan ukoliko je potrebno.
-**Način provjere** | 
+**Način provjere** | Upisani meniji trebaju biti vidljivi studentima u katalogu dostupnih menija.
 **Prioritet [1-5]** | 5
-**Izvor** | 
+**Izvor** | Korisnički zahtjevi za Sustav za praćenje narudžbi u studentskom restoranu
 
 **Identifikator** | **FZ-3**
 -|-
 **Zahtjev** | Sustav će omogućiti prijavu studenata u aplikaciju
 **Obrazloženje** | Studentima će biti omogućena prijava u aplikaciju pomoću X-ice ili JMBAGA i postavljene lozinke.
-**Način provjere** | 
+**Način provjere** | Upis ispravnih korisničkih podataka treba rezultirati uspješnom autentifikacijom. U slučaju upisa neispravnih korisničkih podataka ulazak u aplikaciju neće biti dopušten.
 **Prioritet [1-5]** | 5
-**Izvor** | 
+**Izvor** | Korisnički zahtjevi za Sustav za praćenje narudžbi u studentskom restoranu
 
 **Identifikator** | **FZ-4**
 -|-
 **Zahtjev** | Sustav će omogućiti pregled kupljenih jela.
 **Obrazloženje** | Studentima će u aplikaciji biti dostupan pregled dostupnih jela koja su kupili. Za svako kupljeno jelo postojati će mogućnost recenzije jela i ostavljanje komentara.
-**Način provjere** | 
+**Način provjere** | U aplikaciji mora biti dostupna lista jela koja su kupljena za određeni dan, tjedan i mjesec.
 **Prioritet [1-5]** | 3
-**Izvor** | 
+**Izvor** | Korisnički zahtjevi za Sustav za praćenje narudžbi u studentskom restoranu
 
 **Identifikator** | **FZ-5**
 -|-
 **Zahtjev** | Sustav će omogućiti pregled stvorenih narudžbi.
 **Obrazloženje** | Studentima će u aplikaciji biti dostupan pregled naručenih jela. Nakon stvorene narudžbe u aplikaciji će biti moguće vidjeti status narudžbe. U određenom trenutku moguća su 4 statusa: narudžba zadana, u obradi, jelo pripremljeno, posluženo.
-**Način provjere** | 
+**Način provjere** | Nakon što korisnik (student) stvori narudžbu, u aplikaciji ta ista narudžba mora biti evidentirana te joj mora biti pridijeljen jedan od 4 statusa. Status narudžbe se treba mijenjati prilikom izrade i posluživanja jela kako bi korisnik bio obaviješten o statusu njegove narudžbe.
 **Prioritet [1-5]** | 4
-**Izvor** | 
+**Izvor** | Korisnički zahtjevi za Sustav za praćenje narudžbi u studentskom restoranu
 
 **Identifikator** | **FZ-6**
 -|-
@@ -114,23 +114,23 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 **Obrazloženje** | Zaposlenici će u sustavu imati mogućnost praćenja najpopularnijih jela za određeni dan, tjedan ili mjesec. Biti će moguće praćenje popularnih jela i popularnih stvorenih narudžbi.
 **Način provjere** | 
 **Prioritet [1-5]** | 2
-**Izvor** | 
+**Izvor** | Korisnički zahtjevi za Sustav za praćenje narudžbi u studentskom restoranu
 
 **Identifikator** | **FZ-7**
 -|-
 **Zahtjev** | Sustav će zaposlenicima omogućiti prikaz prosječnog vremena pripreme svakog jela/narudžbe
 **Obrazloženje** | Zaposlenicima će u sustavu biti dostupni podatci o vremenu pripreme svih jela.
-**Način provjere** | 
+**Način provjere** | Svako jelo na katalogu mogućih menija mora imati pridijeljeno prosiječno vrijeme izrade i pripreme.
 **Prioritet [1-5]** | 
-**Izvor** | 
+**Izvor** | Korisnički zahtjevi za Sustav za praćenje narudžbi u studentskom restoranu
 
 **Identifikator** | **FZ-8**
 -|-
 **Zahtjev** | Sustav će omogućiti pregled preostale subvencije dohvaćene sa ISSP Srce.
 **Obrazloženje** | Studenti će u aplikaciji moći vidjeti preostalu subvenciju u mjesecu. Iznos subvencije dohvaćati će se sa ISSP Srce.
-**Način provjere** | 
+**Način provjere** | Iznos preostale subvencije mora biti vidljiv studentima u aplikaciji. Prilikom kupnje i naručivanja jela iznos subvencije se smanjuje.
 **Prioritet [1-5]** | 3
-**Izvor** | 
+**Izvor** | Korisnički zahtjevi za Sustav za praćenje narudžbi u studentskom restoranu
 
 ### 3.1. Dinamika realizacije zahtjeva
 
