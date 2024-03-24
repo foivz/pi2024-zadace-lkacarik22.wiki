@@ -115,7 +115,7 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 **Prioritet [1-5]** | 4
 **Izvor** | Korisnički zahtjevi za Sustav za praćenje narudžbi u studentskom restoranu
 
-Skica zaslona: https://github.com/foivz/pi2024-zadace-lkacarik22/blob/master/Documentation/Skica%20zaslona%20ocijenjivanja%20jela.PNG
+Skica zaslona coijenjivanja jela: https://github.com/foivz/pi2024-zadace-lkacarik22/blob/master/Documentation/Skica%20zaslona%20ocijenjivanja%20jela.PNG
 
 **Identifikator** | **FZ-2**
 -|-
@@ -133,7 +133,7 @@ Skica zaslona: https://github.com/foivz/pi2024-zadace-lkacarik22/blob/master/Doc
 **Prioritet [1-5]** | 5
 **Izvor** | Korisnički zahtjevi za Sustav za praćenje narudžbi u studentskom restoranu
 
-Skica zaslona: https://github.com/foivz/pi2024-zadace-lkacarik22/blob/master/Documentation/Skica%20zaslona%20prijava.PNG
+Skica zaslona prijave: https://github.com/foivz/pi2024-zadace-lkacarik22/blob/master/Documentation/Skica%20zaslona%20prijava.PNG
 
 **Identifikator** | **FZ-4**
 -|-
@@ -143,7 +143,7 @@ Skica zaslona: https://github.com/foivz/pi2024-zadace-lkacarik22/blob/master/Doc
 **Prioritet [1-5]** | 3
 **Izvor** | Korisnički zahtjevi za Sustav za praćenje narudžbi u studentskom restoranu
 
-Skica zaslona: https://github.com/foivz/pi2024-zadace-lkacarik22/blob/master/Documentation/Skica%20zaslona%20pregled%20kupljenih%20jela.PNG
+Skica zaslona pregleda kupljenih jela: https://github.com/foivz/pi2024-zadace-lkacarik22/blob/master/Documentation/Skica%20zaslona%20pregled%20kupljenih%20jela.PNG
 
 **Identifikator** | **FZ-5**
 -|-
@@ -153,7 +153,7 @@ Skica zaslona: https://github.com/foivz/pi2024-zadace-lkacarik22/blob/master/Doc
 **Prioritet [1-5]** | 4
 **Izvor** | Korisnički zahtjevi za Sustav za praćenje narudžbi u studentskom restoranu
 
-Skica zaslona: https://github.com/foivz/pi2024-zadace-lkacarik22/blob/master/Documentation/Skica%20zaslona%20pra%C4%87enja%20statusa%20narud%C5%BEbe.PNG
+Skica zaslona praćenja statusa narudžbe: https://github.com/foivz/pi2024-zadace-lkacarik22/blob/master/Documentation/Skica%20zaslona%20pra%C4%87enja%20statusa%20narud%C5%BEbe.PNG
 
 **Identifikator** | **FZ-6**
 -|-
