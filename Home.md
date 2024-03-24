@@ -73,7 +73,7 @@ U poglavlju 5 vizualiziraju se oznovni elementi korisničkog sučelja za aplikac
 ## 2. Općeniti opis
 ### 2.1. Perspektiva proizvoda
 
-Predložena aplikacija samostalno je softversko rješenje koje je namijenjeno unaprijeđenju mogućnosti studentskog restorana kako bi pratili povratne informacije studenata o kvaliteti obroka koji se poslužuju. Softversko rješenje sadržavati će mobilnu aplikaciju koju će studenti moći preuzeti na svoj mobilni telefon te u sklopu aplikacije moći će recenzirati jela koja su konzumirali u studentskoj menzi i stvarati a la carte narudžbe. Prijava u aplikaciju studentima će biti omogućena pomoću X-ice ili pomoću JMBAG-a i unaprijed zadane lozinke. Aplikcija će koristiti ISSP Srce za praćenje potrošene subvencije i naručenih obroka za svakog studenta. S obzirom da će se studenti prijavljivati u aplikaciju X-icom ili JMBAG-om i lozinkom, aplikacija će biti ovisna o ISSP sustavu za provjeru korisničkih podataka prilikom prijave. Aplikacija nema potrebu izravnog korištelja hardverskih ili komuniakcijskih tehnologija.
+Predložena aplikacija samostalno je softversko rješenje koje je namijenjeno unaprijeđenju mogućnosti studentskog restorana kako bi pratili povratne informacije studenata o kvaliteti obroka koji se poslužuju. Softversko rješenje sadržavati će mobilnu aplikaciju koju će studenti moći preuzeti na svoj mobilni telefon te u sklopu aplikacije moći će recenzirati jela koja su konzumirali u studentskoj menzi i stvarati a la carte narudžbe. Prijava u aplikaciju studentima će biti omogućena pomoću X-ice ili pomoću JMBAG-a i unaprijed zadane lozinke. Aplikcija će koristiti ISSP Srce za praćenje potrošene subvencije i naručenih obroka za svakog studenta. S obzirom da će se studenti prijavljivati u aplikaciju X-icom ili JMBAG-om i lozinkom, aplikacija će biti ovisna o ISSP sustavu za provjeru korisničkih podataka prilikom prijave. Aplikacija nema potrebu izravnog korištelja hardverskih ili komunikcijskih tehnologija.
 
 ### 2.2. Funkcije proizvoda
 
@@ -91,7 +91,17 @@ Korisnici aplikacije očekuju sljedeće mogućnosti:
 
 ### 2.3. Karakteristike korisnika
 
-Korisnici koji će koristiti aplikaciju su studenti i zaposlenici studentskog restorana. Postoje dvije korisničke uloge - zaposlenik i student.  Zaposlenici će imati posebno korisničko sučelje za prijavu i razlićite mogućnosti u aplikaciji za razliku od studenata. Svi korisnici aplikacije imaju različite razine računalne pismenosti. 
+Popis korisnika koji će koristiti sustav nalazi se u tablici 3.
+
+**Korisnici** |
+-|
+Studenti |
+Zaposlenici | 
+Voditelji menze |  
+
+Tablica 3.
+
+Najbrojniji korisnici aplikacije su **studenti**. Studenti pristupaju aplikaciji pomoću mobilnih telefona. Imaju mogućnosti pregledavanja jelovnika, stvaranja narudžbi i ocijenjivanja obroka. Studenti imaju srednju ili visoku razinu računalne pismenosti. **Zaposlenici** menze imaju dozvole mijenjanja i dodavanja menija na katalog obroka. Potrebno im je jednostavno i učinkovito sučelje kako bi efikasno procesirali narudžbe. Zaposlenici imaju nisku ili srednju razinu računalne pismenosti. **Voditelji menze** imaju administrativna prava u sustavu. Imaju statistiku najpopularnijih jela u određenom periodu i brzine pripreme jela i narudžbi. Ukoliko određeno jelo ima nisko prosiječno vrijeme pripreme ili određeno jelo ima niske ocijene u određenom vremenskom roku, voditeljima menze šalje se obavijest. Voditelji menze imaju srednju ili visoku razinu računalne pismenosti.
 
 ### 2.4. Ograničenja
 
