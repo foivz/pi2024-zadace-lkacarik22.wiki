@@ -11,7 +11,7 @@
 * Sustav će zaposlenicima omogućiti prikaz prosječnog vremena pripreme svakog jela/narudžbe  
 * Sustav će omogućiti pregled preostale subvencije dohvaćene sa ISSP Srce.  
 
-Documentation/Dijagram slučajeva korištenja svih FZ.png
+[Documentation/Dijagram slučajeva korištenja svih FZ.png](https://github.com/foivz/pi2024-zadace-lkacarik22/blob/b3d5bf3680d57dfa22565398c43ac3c5a5a6ba72/Documentation/Dijagram%20slu%C4%8Dajeva%20kori%C5%A1tenja%20svih%20FZ.png)
 
 # 2.2. Specifikacija slučaja korištenja _Stvaranje novog zahtjeva_
 ## 2.2.1. Detaljna specifikacija zahtjev1
