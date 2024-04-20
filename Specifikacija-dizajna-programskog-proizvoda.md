@@ -2,14 +2,14 @@
 
 # 2.1. Opis slučajeva korištenja
 
-Sustav će omogućiti ocijenjivanje naručenih jela
-Sustav će zaposlenicima omogućiti upisivanje menija koji se poslužuju
-Sustav će omogućiti prijavu studenata u aplikaciju
-Sustav će omogućiti pregled kupljenih jela
-Sustav će omogućiti pregled stvorenih narudžbi
-Sustav će zaposlenicima omogućiti praćenje popularnih jela
-Sustav će zaposlenicima omogućiti prikaz prosječnog vremena pripreme svakog jela/narudžbe
-Sustav će omogućiti pregled preostale subvencije dohvaćene sa ISSP Srce.
+Sustav će omogućiti ocijenjivanje naručenih jela  
+Sustav će zaposlenicima omogućiti upisivanje menija koji se poslužuju  
+Sustav će omogućiti prijavu studenata u aplikaciju  
+Sustav će omogućiti pregled kupljenih jela  
+Sustav će omogućiti pregled stvorenih narudžbi  
+Sustav će zaposlenicima omogućiti praćenje popularnih jela  
+Sustav će zaposlenicima omogućiti prikaz prosječnog vremena pripreme svakog jela/narudžbe  
+Sustav će omogućiti pregled preostale subvencije dohvaćene sa ISSP Srce.  
 
 # 2.2. Specifikacija slučaja korištenja _Stvaranje novog zahtjeva_
 ## 2.2.1. Detaljna specifikacija zahtjev1
