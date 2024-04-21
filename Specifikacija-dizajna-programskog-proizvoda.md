@@ -2,6 +2,9 @@
 
 # 2.1. Opis slučajeva korištenja
 
+Dijagram slučajeva svih funkcionalnih zahtjeva koji su navedeni u specifikaciji korisničkih zahtjeva nalazi se na slici ispod.  
+
+Lista funkcionalnih zahtjeva uključenih u dijagram slučajeva korištenja:
 * Sustav će omogućiti ocijenjivanje naručenih jela  
 * Sustav će zaposlenicima omogućiti upisivanje menija koji se poslužuju  
 * Sustav će omogućiti prijavu studenata u aplikaciju  
@@ -10,6 +13,8 @@
 * Sustav će zaposlenicima omogućiti praćenje popularnih jela  
 * Sustav će zaposlenicima omogućiti prikaz prosječnog vremena pripreme svakog jela/narudžbe  
 * Sustav će omogućiti pregled preostale subvencije dohvaćene sa ISSP Srce.  
+
+Kako bi se koristile sve funkcionalnosti aplikacije korisnici se prvo moraju prijaviti u sustav (FZ-1). Zaposlenici imaju mogućnost upisivanja menija koji se poslužuju određenog dana. Zaposlenici će tijekom upisa novih menija imati ponuđenu mogućnost pregleda najpopularnijih menija u određenom vremenskom roku. Zaposlenici također imaju opciju prikaza prosječnog vremena pripreme svih jela. Studenti se također moraju prijaviti kako bi koristili aplikaciju. Studenti imaju mogućnosti pregleda kupljenih jela te pregleda stvorenih narudžbi. U sklopu opcija pregleda stvorenih narudžbi studentima će biti ponuđena opcija ocjenjivanja jela koja su konzumirali. Studenti će isto tako imati opciju pregleda preostale mjesečne subvencije.
 
 ![image](https://github.com/foivz/pi2024-zadace-lkacarik22/assets/163014799/70437fd6-6e7b-47aa-93b2-9d6b571c7e89)
 
