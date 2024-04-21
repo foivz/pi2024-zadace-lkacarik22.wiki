@@ -36,6 +36,10 @@ Alternativni procesi | Nije primjenjivo
 
 
 ## 2.2.4. Dijagram aktivnost **Upisivanje menija koji se poslužuju**
+
+![image](https://github.com/foivz/pi2024-zadace-lkacarik22/assets/163014799/e85d43da-3f9b-4492-8d7c-303291bd4861)
+
+
 ## 2.2.5. Dijagram klasa **Upisivanje menija koji se poslužuju**
 # 2.3. Specifikacija slučaja korištenja **Pregled preostale subvencije**
 ## 2.3.1. Detaljna specifikacija **Pregled preostale subvencije**
