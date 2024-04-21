@@ -34,7 +34,21 @@ Alternativni procesi | Nije primjenjivo
 ## 2.2.4. Dijagram aktivnost **Upisivanje menija koji se poslužuju**
 ## 2.2.5. Dijagram klasa **Upisivanje menija koji se poslužuju**
 # 2.3. Specifikacija slučaja korištenja zahtjev2
-## 2.3.1. Detaljna specifikacija zahtjev2 
+## 2.3.1. Detaljna specifikacija zahtjev2
+
+**Naziv** | **Opis**
+-|-
+Naziv | Pregled preostale subvencije sa ISSP Srce (FZ-8)
+Kratki opis | Student mora imati mogućnost pregledati preostalu subvenciju
+Sudionici | Student
+Okidači | Student pristupa ekranu na kojem je prikazana preostala subvencija
+Preduvijet | Student mora biti prijavljen u sustav 
+Stanje sustava nakon uspješnog izvršenja | Sustav je uspješno prikazao preostalu subvenciju za prijavljenog studenta
+Iznimke | Nije primjenjivo
+Stanje sustva nakon pojave iznimke | Nije primjenjivo
+Standardni proces | 1) Student pristupa ekranu gdje je prikazana preostala subvencija  <br>2) Sustav prikazuje preostalu subvenciju  <br>3) Sustav prikazuje iznos primljene subvencije na početku mjeseca  <br>4) Sustav prikazuje datum isplate subvencije sljedećeg mjeseca   
+Alternativni procesi | Nije primjenjivo
+ 
 ## 2.3.2. Skice ekrana uključenih u zahtjev2 
 ## 2.3.3. Dijagram slijeda zahtjev2 
 ## 2.3.4. Dijagram aktivnosti zahtjev2 
