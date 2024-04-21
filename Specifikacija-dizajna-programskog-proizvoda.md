@@ -31,6 +31,10 @@ Alternativni procesi | Nije primjenjivo
 
 ## 2.2.2. Skice ekrana uključenih u **Upisivanje menija koji se poslužuju**
 ## 2.2.3. Dijagram slijeda **Upisivanje menija koji se poslužuju**
+
+![image](https://github.com/foivz/pi2024-zadace-lkacarik22/assets/163014799/d396c07b-cfaf-43e0-bce8-ebc2c83a36f2)
+
+
 ## 2.2.4. Dijagram aktivnost **Upisivanje menija koji se poslužuju**
 ## 2.2.5. Dijagram klasa **Upisivanje menija koji se poslužuju**
 # 2.3. Specifikacija slučaja korištenja zahtjev2
