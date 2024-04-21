@@ -81,7 +81,7 @@ Student ulazi u sustav te prilikom ulaska na sučelje gdje je prikazan iznos sub
 
 ![image](https://github.com/foivz/pi2024-zadace-lkacarik22/assets/163014799/25f0ce07-394b-4043-bef3-f12028db58d3)
 
-U slučaj korištenja uključeni su sudionici student i sama aplikacija. Okidač slučaja korištenja je student. Student ulazi na sučelje gdje je prikazana subvencija te sustav dohvaća podatke o primljenoj subvenciji na početku mejseca, preostaloj subvenciji i datumu uplate sljedeće subvencije. Podatci se zatim priakzuju studentu koji ih ima mogućnost pregledati.
+U slučaj korištenja uključeni su sudionici student i sama aplikacija. Okidač slučaja korištenja je student. Student ulazi na sučelje gdje je prikazana subvencija te sustav dohvaća podatke o primljenoj subvenciji na početku mjeseca, preostaloj subvenciji i datumu uplate sljedeće subvencije. Podatci se zatim priakzuju studentu koji ih ima mogućnost pregledati.
 
 ## 2.3.5. Dijagram klasa **Pregled preostale subvencije**
 
