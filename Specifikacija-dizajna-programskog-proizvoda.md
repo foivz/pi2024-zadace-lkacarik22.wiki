@@ -42,10 +42,13 @@ Zaposlenik ulazi u sustav te prilikom otvaranja forme ze unos menija te sustav k
 
 ![image](https://github.com/foivz/pi2024-zadace-lkacarik22/assets/163014799/e85d43da-3f9b-4492-8d7c-303291bd4861)
 
+U slučaj korištenja uključeni su sudionici zaposlenik i sama aplikacija. Okidač slučaja korištenja je zaposlenik. Zaposlenik pristupa upisu menija te se dohvaća dostupnost određenog menija za datum na koji zaposlenik želi unijeti meni. Potrebno je unijeti datum menija i obavezne stavke te se zatim provjerava je li unesen korektan datum i jesu li unesene sve potrebne stavke. Ukoliko je zaposlenik sve korektno unio meni se uspješno dodaje u sustav.
+
 
 ## 2.2.5. Dijagram klasa **Upisivanje menija koji se poslužuju**
 
 ![image](https://github.com/foivz/pi2024-zadace-lkacarik22/assets/163014799/1240f07c-0848-4ada-94fc-c3dedc7687ed)
+
 
 
 # 2.3. Specifikacija slučaja korištenja **Pregled preostale subvencije**
@@ -69,11 +72,16 @@ Alternativni procesi | Nije primjenjivo
 
 ![image](https://github.com/foivz/pi2024-zadace-lkacarik22/assets/163014799/ef48eee5-3867-45d2-b88a-6aaddab3c7eb)
 
+U dijagramu je sudionik prikazan kao student, a sustav je prikazan kao Sučelje pregleda subvencije, Repozitorij subvencija i Sloj za pristup bazi. Navedenim objektima dodijeljeni su stereotipi. Sučelju pregleda subvencije dodijeljen je stereotip sustava (eng. system), Repozitoriju subvencija dodan je stereotip kontrole (eng. control), a Sloju za pristup bazi podataka pridijeljen je stereotip granice (eng. boundary).
+
+Student ulazi u sustav te prilikom ulaska na sučelje gdje je prikazan iznos subvencije sustav komunicira sa bazom podataka i provjerava dostupnost subvencije za studenta. Sustav vraća iznos dostupne subvencije za određeni mjesec i salvo uplaćene subvencije na početku mjeseca. Student zatim pregledava svoj iznos preostale subvencije.
+
 
 ## 2.3.4. Dijagram aktivnosti **Pregled preostale subvencije**   
 
 ![image](https://github.com/foivz/pi2024-zadace-lkacarik22/assets/163014799/25f0ce07-394b-4043-bef3-f12028db58d3)
 
+U slučaj korištenja uključeni su sudionici student i sama aplikacija. Okidač slučaja korištenja je student. Student ulazi na sučelje gdje je prikazana subvencija te sustav dohvaća podatke o primljenoj subvenciji na početku mejseca, preostaloj subvenciji i datumu uplate sljedeće subvencije. Podatci se zatim priakzuju studentu koji ih ima mogućnost pregledati.
 
 ## 2.3.5. Dijagram klasa **Pregled preostale subvencije**
 
