@@ -73,5 +73,9 @@ Alternativni procesi | Nije primjenjivo
 
 
 ## 2.3.5. Dijagram klasa **Pregled preostale subvencije**
+
+![image](https://github.com/foivz/pi2024-zadace-lkacarik22/assets/163014799/f9728868-7246-4d87-8084-c82de09e247b)
+
+
 # 2.4. Kompletan dijagram klasa
 # 2.5. Kompletan model podataka (ERA dijagram)
