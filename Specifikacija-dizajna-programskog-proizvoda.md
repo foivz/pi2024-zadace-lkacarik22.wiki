@@ -27,7 +27,7 @@ Stanje sustava nakon uspješnog izvršenja | Zaposlenik je uspješno upisao novi
 Iznimke | Zaposlenik pri upisu menija nije stavio jednu od obaveznih stavki (juha, glavno jelo, desert)
 Stanje sustva nakon pojave iznimke | Sustav upozorava zaposlenika kako nije unio sve potrebne stavke
 Standardni proces | 1) Zaposlenik pristupa upisivanju novog menija  <br>2) Zaposlenik odabire datum za koji unosi meni  <br>3) Zaposlenik unosi obavezne stavke menija  <br>4) Zaposlenik unosi novi meni  <br>5) Novouneseni meni se pohranjuje na sustavu  
-Alternativni procesi | ...
+Alternativni procesi | Nije primjenjivo
 
 ## 2.2.2. Skice ekrana uključenih u **Upisivanje menija koji se poslužuju**
 ## 2.2.3. Dijagram slijeda **Upisivanje menija koji se poslužuju**
