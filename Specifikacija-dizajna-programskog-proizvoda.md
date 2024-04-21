@@ -37,8 +37,8 @@ Alternativni procesi | Nije primjenjivo
 
 ## 2.2.4. Dijagram aktivnost **Upisivanje menija koji se poslužuju**
 ## 2.2.5. Dijagram klasa **Upisivanje menija koji se poslužuju**
-# 2.3. Specifikacija slučaja korištenja zahtjev2
-## 2.3.1. Detaljna specifikacija zahtjev2
+# 2.3. Specifikacija slučaja korištenja **Pregled preostale subvencije**
+## 2.3.1. Detaljna specifikacija **Pregled preostale subvencije**
 
 **Naziv** | **Opis**
 -|-
@@ -53,9 +53,9 @@ Stanje sustva nakon pojave iznimke | Nije primjenjivo
 Standardni proces | 1) Student pristupa ekranu gdje je prikazana preostala subvencija  <br>2) Sustav prikazuje preostalu subvenciju  <br>3) Sustav prikazuje iznos primljene subvencije na početku mjeseca  <br>4) Sustav prikazuje datum isplate subvencije sljedećeg mjeseca   
 Alternativni procesi | Nije primjenjivo
  
-## 2.3.2. Skice ekrana uključenih u zahtjev2 
-## 2.3.3. Dijagram slijeda zahtjev2 
-## 2.3.4. Dijagram aktivnosti zahtjev2 
-## 2.3.5. Dijagram klasa zahtjev2 
+## 2.3.2. Skice ekrana uključenih u **Pregled preostale subvencije** 
+## 2.3.3. Dijagram slijeda **Pregled preostale subvencije**2 
+## 2.3.4. Dijagram aktivnosti **Pregled preostale subvencije** 
+## 2.3.5. Dijagram klasa **Pregled preostale subvencije**
 # 2.4. Kompletan dijagram klasa
 # 2.5. Kompletan model podataka (ERA dijagram)
