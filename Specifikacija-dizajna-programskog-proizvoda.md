@@ -34,6 +34,9 @@ Alternativni procesi | Nije primjenjivo
 
 ![image](https://github.com/foivz/pi2024-zadace-lkacarik22/assets/163014799/d396c07b-cfaf-43e0-bce8-ebc2c83a36f2)
 
+U dijagramu je sudionik prikazan kao zaposlenik, a sustav je prikazan kao Forma za upis menija, Repozitorij menija i Sloj za pristup bazi. Navedenim objektima dodijeljeni su stereotipi. Formi za upis menija dodijeljen je stereotip sustava (eng. system), Repozitoriju menija dodan je stereotip kontrole (eng. control), a Sloju za pristup bazi podataka pridijeljen je stereotip granice (eng. boundary). Samom meniju pridijeljen je stereotip entiteta (eng. entity).  
+
+Zaposlenik ulazi u sustav te prilikom otvaranja forme ze unos menija te sustav komunicira sa bazom podataka i provjerava koji meniji su dostupni na datum kada zaposlenik ulazi u sustav. Zatim zaposlenik unosi stavke određenog menija i bira dostupan datum te pritišće gumb unesi. Stvara se novi objekt meni koji provjerava jesu li unesene sve potrebne stavke i je li datum ispravan te ukoliko je sve ispravno meni se uspješno stvara i unosi u sustav.
 
 ## 2.2.4. Dijagram aktivnost **Upisivanje menija koji se poslužuju**
 
