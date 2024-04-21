@@ -25,12 +25,8 @@ Okidači | Zaposlenik pristupa sustavu za upis menija
 Preduvijet | Zaposlenik mora biti prijavljen u sustav 
 Stanje sustava nakon uspješnog izvršenja | Zaposlenik je uspješno upisao novi meni u sustav. Ažurirala se lista dostupnih menija.
 Iznimke | Zaposlenik pri upisu menija nije stavio jednu od obaveznih stavki (juha, glavno jelo, desert)
-Stanje sustva nakon pojave iznimke | Sustav upozorava zaposlenika kako nije unio sve pottrebne stavke
-Standardni proces | 1) Zaposlenik pristupa upisivanju novog menija  
-2) Zaposlenik odabire datum za koji unosi meni  
-3) Zaposlenik unosi obavezne stavke menija  
-4) Zaposlenik unosi novi meni  
-5) Novouneseni meni se pohranjuje na sustavu
+Stanje sustva nakon pojave iznimke | Sustav upozorava zaposlenika kako nije unio sve potrebne stavke
+Standardni proces | 1) Zaposlenik pristupa upisivanju novog menija  2) Zaposlenik odabire datum za koji unosi meni  3) Zaposlenik unosi obavezne stavke menija  4) Zaposlenik unosi novi meni  5) Novouneseni meni se pohranjuje na sustavu  
 Alternativni procesi | ...
 
 ## 2.2.2. Skice ekrana uključenih u **Upisivanje menija koji se poslužuju**
