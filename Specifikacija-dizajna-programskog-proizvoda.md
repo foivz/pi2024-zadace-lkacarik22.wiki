@@ -13,26 +13,26 @@
 
 ![image](https://github.com/foivz/pi2024-zadace-lkacarik22/assets/163014799/70437fd6-6e7b-47aa-93b2-9d6b571c7e89)
 
-# 2.2. Specifikacija slučaja korištenja zahtjev1
-## 2.2.1. Detaljna specifikacija zahtjev1
+# 2.2. Specifikacija slučaja korištenja **Upisivanje menija koji se poslužuju**
+## 2.2.1. Detaljna specifikacija **Upisivanje menija koji se poslužuju**
 
 **Naziv** | **Opis**
 -|-
-Naziv | naziv imena
-Kratki opis | kratki opis
-Sudionici | sudionici
-Okidači | okidac
-Preduvijet | preduvjet
-Stanje sustava nakon uspješnog izvršenja | stanje sustava
-Iznimke | iznimka
-Stanje sustva nakon pojave iznimke | stanje nakon iznimke
-Standardni proces | standarno
-Alternativni procesi | alternative
+Naziv | Upisivanje menija koji se poslužuju (FZ-?)
+Kratki opis | Zaposlenik mora imati mogućnost upisa novih menija u sustav
+Sudionici | Zaposlenik
+Okidači | Zaposlenik pristupa sustavu za upis menija
+Preduvijet | Zaposlenik mora biti prijavljen u sustav 
+Stanje sustava nakon uspješnog izvršenja | Zaposlenik je uspješno upisao novi meni u sustav. Ažurirala se lista dostupnih menija.
+Iznimke | Zaposlenik pri upisu menija nije stavio jednu od obaveznih stavki (juha, glavno jelo, desert)
+Stanje sustva nakon pojave iznimke | Sustav upozorava zaposlenika kako nije unio sve pottrebne stavke
+Standardni proces | ...
+Alternativni procesi | ...
 
-## 2.2.2. Skice ekrana uključenih u zahtjev1
-## 2.2.3. Dijagram slijeda zahtjev1
-## 2.2.4. Dijagram aktivnosti zahtjev1
-## 2.2.5. Dijagram klasa zahtjev1
+## 2.2.2. Skice ekrana uključenih u **Upisivanje menija koji se poslužuju**
+## 2.2.3. Dijagram slijeda **Upisivanje menija koji se poslužuju**
+## 2.2.4. Dijagram aktivnost **Upisivanje menija koji se poslužuju**
+## 2.2.5. Dijagram klasa **Upisivanje menija koji se poslužuju**
 # 2.3. Specifikacija slučaja korištenja zahtjev2
 ## 2.3.1. Detaljna specifikacija zahtjev2 
 ## 2.3.2. Skice ekrana uključenih u zahtjev2 
