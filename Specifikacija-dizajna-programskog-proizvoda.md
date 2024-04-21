@@ -41,6 +41,10 @@ Alternativni procesi | Nije primjenjivo
 
 
 ## 2.2.5. Dijagram klasa **Upisivanje menija koji se poslužuju**
+
+![image](https://github.com/foivz/pi2024-zadace-lkacarik22/assets/163014799/1240f07c-0848-4ada-94fc-c3dedc7687ed)
+
+
 # 2.3. Specifikacija slučaja korištenja **Pregled preostale subvencije**
 ## 2.3.1. Detaljna specifikacija **Pregled preostale subvencije**
 
