@@ -13,7 +13,7 @@
 
 ![image](https://github.com/foivz/pi2024-zadace-lkacarik22/assets/163014799/70437fd6-6e7b-47aa-93b2-9d6b571c7e89)
 
-# 2.2. Specifikacija slučaja korištenja _Stvaranje novog zahtjeva_
+# 2.2. Specifikacija slučaja korištenja zahtjev1
 ## 2.2.1. Detaljna specifikacija zahtjev1
 
 **Naziv** | **Opis**
