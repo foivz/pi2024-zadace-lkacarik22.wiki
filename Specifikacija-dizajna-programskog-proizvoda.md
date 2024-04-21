@@ -16,13 +16,18 @@
 # 2.2. Specifikacija slučaja korištenja _Stvaranje novog zahtjeva_
 ## 2.2.1. Detaljna specifikacija zahtjev1
 
-**Identifikator** | **FZ-1**
+**Naziv** | **Opis**
 -|-
-**Zahtjev** | Sustav će omogućiti ocijenjivanje naručenih jela.
-**Obrazloženje** | Aplikacija studentima mora omogućiti ocijenjivanje naručenih jela na skali od 1 do 5. Postojati će opcija za ocjenu ukusa i količine hrane. Nakon ocijenjivanja biti će moguće ostaviti komentar. 
-**Način provjere** | Unos ocjene za određeno jelo i objava komentara treba rezultirati povratnom porukom na grafičkom sučelju kako je ocjena dana ili komentar obijavljen.
-**Prioritet [1-5]** | 4
-**Izvor** | Korisnički zahtjevi za Sustav za praćenje narudžbi u studentskom restoranu
+Naziv | naziv imena
+Kratki opis | kratki opis
+Sudionici | sudionici
+Okidači | okidac
+Preduvijet | preduvjet
+Stanje sustava nakon uspješnog izvršenja | stanje sustava
+Iznimke | iznimka
+Stanje sustva nakon pojave iznimke | stanje nakon iznimke
+Standardni proces | standarno
+Alternativni procesi | alternative
 
 ## 2.2.2. Skice ekrana uključenih u zahtjev1
 ## 2.2.3. Dijagram slijeda zahtjev1
