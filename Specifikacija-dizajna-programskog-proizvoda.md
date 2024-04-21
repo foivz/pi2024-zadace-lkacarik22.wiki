@@ -78,4 +78,8 @@ Alternativni procesi | Nije primjenjivo
 
 
 # 2.4. Kompletan dijagram klasa
+
+![image](https://github.com/foivz/pi2024-zadace-lkacarik22/assets/163014799/278bcd74-8acb-4160-87c9-70eafa80cb18)
+
+
 # 2.5. Kompletan model podataka (ERA dijagram)
