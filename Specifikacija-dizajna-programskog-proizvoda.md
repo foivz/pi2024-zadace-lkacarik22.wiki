@@ -92,7 +92,11 @@ U slučaj korištenja uključeni su sudionici student i sama aplikacija. Okidač
 
 ![image](https://github.com/foivz/pi2024-zadace-lkacarik22/assets/163014799/278bcd74-8acb-4160-87c9-70eafa80cb18)
 
+U kompletnom dijagramu klasa spojeni su dijagrami obrađenih slučajeva korištenja. Sve klase komuniciraju sa samo jednom bazom podataka koja je direktno spojena sa repozitorijem subvencija i menija.
+
 
 # 2.5. Kompletan model podataka (ERA dijagram)
 
 ![image](https://github.com/foivz/pi2024-zadace-lkacarik22/assets/163014799/9a95b087-f358-47b8-b621-3958148b0de2)
+
+Na ERA modelu nalaze se 5 tablica Zaposlenik, Student, Meni, Subvencija i Kupljeno. Svaki meni koji je unesen na sustav ima pridijeljenog zaposlenika koji ga je unio u sustav te jedan meni može unijeti samo jedan zaposlenik dok svaki zaposlenik može unositi više menija. Svaki meni ima točno određenu jednu subvenciju koja se primjenjuje na svaku stavku. Tablica kupljeno zapisuje ID studenta i ID menija koji je student kupio.
