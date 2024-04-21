@@ -54,7 +54,11 @@ Standardni proces | 1) Student pristupa ekranu gdje je prikazana preostala subve
 Alternativni procesi | Nije primjenjivo
  
 ## 2.3.2. Skice ekrana uključenih u **Pregled preostale subvencije** 
-## 2.3.3. Dijagram slijeda **Pregled preostale subvencije**2 
+## 2.3.3. Dijagram slijeda **Pregled preostale subvencije**  
+
+![image](https://github.com/foivz/pi2024-zadace-lkacarik22/assets/163014799/ef48eee5-3867-45d2-b88a-6aaddab3c7eb)
+
+
 ## 2.3.4. Dijagram aktivnosti **Pregled preostale subvencije** 
 ## 2.3.5. Dijagram klasa **Pregled preostale subvencije**
 # 2.4. Kompletan dijagram klasa
