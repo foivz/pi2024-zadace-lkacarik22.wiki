@@ -83,3 +83,5 @@ Alternativni procesi | Nije primjenjivo
 
 
 # 2.5. Kompletan model podataka (ERA dijagram)
+
+![image](https://github.com/foivz/pi2024-zadace-lkacarik22/assets/163014799/9a95b087-f358-47b8-b621-3958148b0de2)
